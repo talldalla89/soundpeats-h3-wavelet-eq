@@ -2,6 +2,8 @@
 
 Five EQ profiles for the SOUNDPEATS H3, made for the **Rock&roll preset with ANC off**.
 
+![Two H3 "Classic" preset curves compared, and the EQ curves of the five Wavelet profiles](h3-eq-overview.png)
+
 ## Before you import
 
 1. In the SOUNDPEATS or PeatsAudio app, select the **Rock (Rock&roll)** preset.
