@@ -49,3 +49,8 @@ Fernanda Gunsan, Hi End Portable. Cross-checks: Earphones Archive, ToneDeafMonk 
 Preset data: [PairFree](https://github.com/Omega-Destroyer/PairFree).
 
 These people did not review or endorse the profiles. Not affiliated with SOUNDPEATS.
+
+## License
+
+[CC0 1.0](LICENSE): use, change and share these profiles freely, no attribution needed.
+This covers the profiles and this README, not the source measurements, which belong to their authors.
